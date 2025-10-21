@@ -7,7 +7,7 @@
 **Data Science Interview Coach** is a **Retrieval-Augmented Generation (RAG)** based application designed to help learners practice and understand data science interview concepts interactively.  
 It uses **LangChain**, **Chroma**, and **Google Gemini 2.0 Flash** to retrieve and generate precise, context-aware answers to user questions about machine learning, statistics, and related topics.  
 
-This project was developed as part of the **GAIH Generative AI Bootcamp (2025)**.  
+This project was developed as part of the **Turkish AI Hub Generative AI Bootcamp (2025)**.  
 
 ---
 
@@ -168,7 +168,7 @@ This project was created for educational purposes as part of the **GAIH Generati
 
 ## 🙌 Acknowledgements
 Special thanks to:
-- **Global AI Hub (GAIH)** mentors for guidance  
+- **Turkish AI Hub** mentors for guidance  
 - Open-source datasets (Kaggle, Hugging Face)  
 - Google for Gemini API access  
 - Hugging Face for deployment infrastructure  
