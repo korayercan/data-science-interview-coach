@@ -1,0 +1,44 @@
+# --- Python & virtual environment ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.log
+*.csv~
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+
+# --- Environment files ---
+.env
+.env.*
+
+# --- IDE & editor configs ---
+.idea/
+.vscode/
+*.code-workspace
+*.ipynb_checkpoints
+
+# --- Data & Vector Store ---
+chroma_genai_qa/
+data/*.parquet
+data/*.zip
+data/*.rar
+data/*.tar
+data/*.gz
+
+# --- OS junk files ---
+.DS_Store
+Thumbs.db
+
+# --- Streamlit cache ---
+.streamlit/
+.streamlit/secrets.toml
+
+# --- Notebook checkpoints ---
+.ipynb_checkpoints/

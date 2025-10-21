@@ -1,0 +1,28 @@
+# === Core LangChain packages ===
+langchain==0.3.7
+langchain-community==0.3.7
+langchain-core==0.3.19
+langchain-text-splitters==0.3.2
+
+# === Integrations ===
+langchain-google-genai==2.0.6
+langchain-huggingface==0.1.2
+chromadb==0.5.23
+
+# === ML / Embedding dependencies ===
+sentence-transformers==3.0.1
+transformers>=4.40.0
+torch>=2.2.0
+
+# === Data & utility ===
+pandas==2.2.2
+numpy>=1.26.0
+pydantic==2.9.2
+protobuf==4.25.3
+python-dotenv==1.0.1
+tqdm>=4.66.0
+
+# === Optional but recommended ===
+fastapi==0.115.0
+uvicorn==0.31.1
+streamlit==1.39.0
